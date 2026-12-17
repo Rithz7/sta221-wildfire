@@ -1,0 +1,31 @@
+model_key,model_family,variant,uses_weather,period,fires_reviewed,large_found,total_large,precision,recall
+lasso_cumulative,LASSO,All prior history,Yes,2016-2020 (test),4390,259,520,0.0589977220956719,0.4980769230769231
+lasso_cumulative,LASSO,All prior history,Yes,2021-2024 (test),3068,150,282,0.0488917861799217,0.5319148936170213
+lasso_removed,LASSO,History removed,Yes,2016-2020 (test),4390,240,520,0.0546697038724373,0.4615384615384615
+lasso_removed,LASSO,History removed,Yes,2021-2024 (test),3068,140,282,0.0456323337679269,0.4964539007092198
+lasso_five_year,LASSO,5-year history,Yes,2016-2020 (test),4390,252,520,0.0574031890660592,0.4846153846153846
+lasso_five_year,LASSO,5-year history,Yes,2021-2024 (test),3068,146,282,0.0475880052151238,0.5177304964539007
+boost_cumulative,Hist. gradient boosting,All prior history,Yes,2016-2020 (test),4390,249,520,0.0567198177676537,0.4788461538461538
+boost_cumulative,Hist. gradient boosting,All prior history,Yes,2021-2024 (test),3068,152,282,0.0495436766623207,0.5390070921985816
+boost_removed,Hist. gradient boosting,History removed,Yes,2016-2020 (test),4390,238,520,0.0542141230068337,0.4576923076923077
+boost_removed,Hist. gradient boosting,History removed,Yes,2021-2024 (test),3068,141,282,0.0459582790091264,0.5
+boost_five_year,Hist. gradient boosting,5-year history,Yes,2016-2020 (test),4390,253,520,0.057630979498861,0.4865384615384615
+boost_five_year,Hist. gradient boosting,5-year history,Yes,2021-2024 (test),3068,156,282,0.0508474576271186,0.5531914893617021
+elastic_cumulative,Elastic net,All prior history,Yes,2016-2020 (test),4390,264,520,0.060136674259681,0.5076923076923077
+elastic_cumulative,Elastic net,All prior history,Yes,2021-2024 (test),3068,151,282,0.0492177314211212,0.5354609929078015
+forest,Random forest (bootstrap),Standard,Yes,2016-2020 (test),4390,246,520,0.0560364464692482,0.473076923076923
+forest,Random forest (bootstrap),Standard,Yes,2021-2024 (test),3068,154,282,0.0501955671447196,0.5460992907801419
+forest_all_rows,Random forest (all rows),Standard,Yes,2016-2020 (test),4390,247,520,0.0562642369020501,0.475
+forest_all_rows,Random forest (all rows),Standard,Yes,2021-2024 (test),3068,152,282,0.0495436766623207,0.5390070921985816
+full_ridge,Ridge,Standard,Yes,2016-2020 (test),4390,264,520,0.060136674259681,0.5076923076923077
+full_ridge,Ridge,Standard,Yes,2021-2024 (test),3068,151,282,0.0492177314211212,0.5354609929078015
+pca_ridge,Ridge + weather PCA,Standard,Yes,2016-2020 (test),4390,257,520,0.0585421412300683,0.4942307692307692
+pca_ridge,Ridge + weather PCA,Standard,Yes,2021-2024 (test),3068,144,282,0.0469361147327249,0.5106382978723404
+xgboost_fixed,XGBoost (200 trees),Standard,Yes,2016-2020 (test),4390,257,520,0.0585421412300683,0.4942307692307692
+xgboost_fixed,XGBoost (200 trees),Standard,Yes,2021-2024 (test),3068,161,282,0.052477183833116,0.5709219858156028
+xgboost_weighted,XGBoost (weighted),Standard,Yes,2016-2020 (test),4390,262,520,0.0596810933940774,0.5038461538461538
+xgboost_weighted,XGBoost (weighted),Standard,Yes,2021-2024 (test),3068,154,282,0.0501955671447196,0.5460992907801419
+fire_only_lasso,LASSO,No weather,No,2016-2020 (test),4390,229,520,0.0521640091116173,0.4403846153846154
+fire_only_lasso,LASSO,No weather,No,2021-2024 (test),3068,127,282,0.0413950456323337,0.450354609929078
+fire_only_boost,Hist. gradient boosting,No weather,No,2016-2020 (test),4390,231,520,0.0526195899772209,0.4442307692307692
+fire_only_boost,Hist. gradient boosting,No weather,No,2021-2024 (test),3068,115,282,0.03748370273794,0.4078014184397163

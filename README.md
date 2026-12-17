@@ -61,3 +61,7 @@ python -m model.tune_boosting_precision        # Optional precision-tuning exper
 Keep `src` on the Python path when loading saved models. The elastic-net estimator is in [src/model/elastic_logit.py](src/model/elastic_logit.py).
 
 In 2021–2024, fixed-tree XGBoost found **161 of 282 large fires** in its highest-risk 10%, for **5.25% precision** and **57.1% recall**. With weather removed, the same model configuration found **132** at the same review budget. [Model comparison](results/top10_model_comparison.csv) · [Weather comparison](results/weather_ablation.csv)
+
+## Dashboard
+
+An interactive [Tableau Public dashboard](TABLEAU_URL) shows fires by year, where large fires happened, and how many large fires each model catches at a 10% review budget. The workbook and its data are in [tableau/](tableau/).
