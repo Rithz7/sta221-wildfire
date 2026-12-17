@@ -2,7 +2,7 @@
 
 An interactive Tableau Public dashboard built from the committed results in `results/`.
 
-**Live:** TABLEAU_URL
+**Live:** https://public.tableau.com/app/profile/rithvik.rahul/viz/CaliforniaWildfireEscalationDashboard/WillItGrowCaliforniawildfireescalation1992-2024
 
 | File | What it is |
 |---|---|

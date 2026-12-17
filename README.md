@@ -64,4 +64,4 @@ In 2021–2024, fixed-tree XGBoost found **161 of 282 large fires** in its highe
 
 ## Dashboard
 
-An interactive [Tableau Public dashboard](TABLEAU_URL) shows fires by year, where large fires happened, and how many large fires each model catches at a 10% review budget. The workbook and its data are in [tableau/](tableau/).
+An interactive [Tableau Public dashboard](https://public.tableau.com/app/profile/rithvik.rahul/viz/CaliforniaWildfireEscalationDashboard/WillItGrowCaliforniawildfireescalation1992-2024) shows fires by year, where large fires happened, and how many large fires each model catches at a 10% review budget. The workbook and its data are in [tableau/](tableau/).
