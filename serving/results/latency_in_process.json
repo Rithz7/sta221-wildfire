@@ -1,0 +1,29 @@
+{
+ "label": "in_process",
+ "cpu": "x86_64",
+ "rows_from": "2021-2024 test fires",
+ "url": null,
+ "single": {
+  "n": 1000,
+  "p50_ms": 18.77,
+  "p95_ms": 23.42,
+  "p99_ms": 29.79,
+  "mean_ms": 19.42
+ },
+ "batch_100": {
+  "n": 50,
+  "p50_ms": 25.08,
+  "p95_ms": 28.7,
+  "p99_ms": 31.41,
+  "mean_ms": 25.56,
+  "rows_per_sec": 3987
+ },
+ "batch_1000": {
+  "n": 50,
+  "p50_ms": 55.06,
+  "p95_ms": 76.12,
+  "p99_ms": 85.42,
+  "mean_ms": 59.16,
+  "rows_per_sec": 18162
+ }
+}

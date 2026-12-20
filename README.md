@@ -61,3 +61,8 @@ python -m model.tune_boosting_precision        # Optional precision-tuning exper
 Keep `src` on the Python path when loading saved models. The elastic-net estimator is in [src/model/elastic_logit.py](src/model/elastic_logit.py).
 
 In 2021–2024, fixed-tree XGBoost found **161 of 282 large fires** in its highest-risk 10%, for **5.25% precision** and **57.1% recall**. With weather removed, the same model configuration found **132** at the same review budget. [Model comparison](results/top10_model_comparison.csv) · [Weather comparison](results/weather_ablation.csv)
+
+## Serving API
+
+[serving/](serving/) wraps the random forest in a FastAPI service with MLflow experiment tracking and a Docker image. On a 4-vCPU VM a single fire scores in 24.5 ms (p50) over HTTP from the container, and a batch of 1,000 in 106 ms. See [serving/README.md](serving/README.md).
+

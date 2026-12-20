@@ -1,0 +1,31 @@
+{
+ "label": "docker",
+ "cpu": "x86_64",
+ "rows_from": "2021-2024 test fires",
+ "url": "http://127.0.0.1:8000",
+ "single": {
+  "n": 1000,
+  "p50_ms": 24.45,
+  "p95_ms": 31.97,
+  "p99_ms": 39.54,
+  "mean_ms": 25.4,
+  "server_p50_ms": 22.72
+ },
+ "parity_max_abs_diff": 0.0,
+ "batch_100": {
+  "n": 50,
+  "p50_ms": 36.72,
+  "p95_ms": 42.15,
+  "p99_ms": 50.37,
+  "mean_ms": 37.25,
+  "rows_per_sec": 2723
+ },
+ "batch_1000": {
+  "n": 50,
+  "p50_ms": 106.08,
+  "p95_ms": 136.02,
+  "p99_ms": 156.35,
+  "mean_ms": 108.14,
+  "rows_per_sec": 9427
+ }
+}
