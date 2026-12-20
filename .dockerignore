@@ -1,0 +1,5 @@
+*
+!serving/requirements.txt
+!serving/app.py
+!serving/__init__.py
+!serving/model/forest.joblib

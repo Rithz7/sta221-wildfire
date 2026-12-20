@@ -1,0 +1,5 @@
+# Training with MLflow tracking, tests and the latency benchmark (on top of ../requirements.txt).
+-r requirements.txt
+mlflow==3.18.2
+httpx==0.29.0
+pytest==9.2.0
